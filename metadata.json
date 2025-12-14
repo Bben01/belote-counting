@@ -1,0 +1,5 @@
+{
+  "name": "Belote Score AI",
+  "description": "Un carnet de score intelligent pour la Belote et la Coinche avec reconnaissance de texte.",
+  "requestFramePermissions": []
+}
